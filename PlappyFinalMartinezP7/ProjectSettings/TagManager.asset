@@ -41,3 +41,12 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: 'Back ground '
+    uniqueID: 1866433115
+    locked: 0
+  - name: 'Midground '
+    uniqueID: 180785497
+    locked: 0
+  - name: 'Foregraund '
+    uniqueID: 1638459699
+    locked: 0
